@@ -3,6 +3,7 @@ The **Audit Plugin for PostgreSQL** is a PostgreSQL plugin from McAfee providing
 * [[Installation]]
 * [[Troubleshooting]]
 * [[Configuration]]
+* [[Known Limitations]]
 * [[Issues]]
 * [[Changelog]]
 * [[License]]
