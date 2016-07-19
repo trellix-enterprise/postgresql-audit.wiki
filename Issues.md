@@ -9,7 +9,7 @@ Make sure to include the full PostgreSQL Server version and Audit Plugin version
         select version();
 
 Please include with the issue all Audit plugin settings used for configuration in `postgresl.conf` and the output of the Audit plugin in the PostgreSQL error log. The log file location is configured in the `postgresql.conf` configuration
-file.  You can see the log destination ('syslog', a file or something else) using the command:
+file.  You can see the log destination (`syslog`, a file or something else) using the command:
 
          show log_destination;
 
