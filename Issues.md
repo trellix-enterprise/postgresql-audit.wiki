@@ -4,7 +4,7 @@ This includes: bugs, feature requests and questions regarding installation/confi
 
 Please try to describe the issue verbosely. Try to see if it reproduces and include a detailed description on how to reproduce.
 
-Make sure to include the full PostgreSQL Server version and Audit Plugin version. To print MySQL Server version: log into PostgreSQL and execute the command:
+Make sure to include the full PostgreSQL Server version and Audit Plugin version. To print PostgreSQL Server version: log into PostgreSQL and execute the command:
 
         select version();
 
