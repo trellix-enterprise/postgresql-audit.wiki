@@ -8,15 +8,15 @@ Available Audit Plugin configuration variables:
 
 * **isecgaudit.json_file**: Log json records to a file. Set to ON or OFF.
 
-* **isecgaudit.json_file_name**: json log file name. If isecgaudit.audit_json_file
-option is enabled will write audit trail to this file. Value may be
+* **isecgaudit.json_file_name**: json log file name. If the `isecgaudit.audit_json_file`
+option is enabled the plugin writes the audit trail to this file. The value may be
 either an absolute path or relative to the PostgreSQL datadir. Default value:
-mysql-audit.json.
+`/tmp/isecgaudit.json`.
 
 * **isecgaudit.json_socket**: Log json records to a UNIX domain socket. Set to ON or OFF.
 
-* **isecgaudit.json_socket_name**: json UNIX socket name. If isecgaudit.json_socket
-option is enabled will write audit trail to this UNIX socket.
+* **isecgaudit.json_socket_name**: json UNIX socket name. If the `isecgaudit.json_socket`
+option is enabled the plugin writes the audit trail to this UNIX domain socket.
 
 * **isecgaudit.header_msg**: Log header messages. Set to ON or OFF. Default value: ON.
 
