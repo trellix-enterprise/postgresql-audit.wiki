@@ -4,9 +4,9 @@ There are a few known limitations.
 
 * The plugin cannot determine the accessed object for certain statements:
 
-+ `CREATE MATERIALIZED VIEW`
+    + `CREATE MATERIALIZED VIEW`
 
-+ `CREATE SCHEMA` when no schema name is supplied. (The SQL syntax allows this in certain cases.)
+    + `CREATE SCHEMA` when no schema name is supplied. (The SQL syntax allows this in certain cases.)
 
-+ `DROP CAST`
+    + `DROP CAST`
 
