@@ -10,3 +10,4 @@ There are a few known limitations.
 
     + `DROP CAST`
 
+* When logging to a file, records are flushed when the standard I/O buffer fills up and/or when the session ends.
