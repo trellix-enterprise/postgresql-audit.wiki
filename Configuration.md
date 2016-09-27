@@ -8,7 +8,7 @@ Available Audit Plugin configuration variables:
 
 * **audit.json_file**: Log json records to a file. Set to ON or OFF.
 
-* **audit.json_file_name**: json log file name. If the `gaudit.audit_json_file`
+* **audit.json_file_name**: json log file name. If the `audit.audit_json_file`
 option is enabled the plugin writes the audit trail to this file. The value may be
 either an absolute path or relative to the PostgreSQL datadir. Default value:
 `audit.json`.
