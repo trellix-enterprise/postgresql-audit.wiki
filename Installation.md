@@ -34,6 +34,10 @@ Find the line with `shared_preload_libraries` and change it to read:
 
         shared_preload_libraries = 'audit'
 
+If you are already loading libraries, then add 'audit' to the end of the comma-separated list. As an example:
+
+        shared_preload_libraries = 'pg_stat_statements,audit'
+
 4. To enable logging to a file, add this line:
 
 	audit.json_file = 1
