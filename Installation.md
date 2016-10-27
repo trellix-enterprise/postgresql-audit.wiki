@@ -38,9 +38,9 @@ Find the line with `shared_preload_libraries` and change it to read:
 
         shared_preload_libraries = 'pg_stat_statements,audit'
 
-4. To enable logging to a file, add this line:
-
-	audit.json_file = 1
+4. To enable logging: 
+    * To log to a file, add the following line: `audit.json_file = 1`
+    * To log to a Unix domain socket, add the following line: `audit.json_socket = 1`
 
 5. Restart the database:
 
