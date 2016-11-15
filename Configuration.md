@@ -13,9 +13,9 @@ option is enabled the plugin writes the audit trail to this file. The value may 
 either an absolute path or relative to the PostgreSQL datadir. Default value:
 `audit.json`.
 
-* **audit.json_socket**: Log json records to a UNIX domain socket. Set to ON or OFF.
+* **audit.json_unix_socket**: Log json records to a UNIX domain socket. Set to ON or OFF.
 
-* **audit.json_socket_name**: json UNIX socket name. If the `audit.json_socket`
+* **audit.json_unix_socket_name**: json UNIX socket name. If the `audit.json_unix_socket`
 option is enabled the plugin writes the audit trail to this UNIX domain socket.
 
 * **audit.header_msg**: Log header messages. Set to ON or OFF. Default value: ON.
