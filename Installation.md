@@ -27,7 +27,7 @@ The following assumes your PostgreSQL installation is in something like
 
         cp ./audit.so /usr/pgsql-9.5/lib/audit.so
         cp ./audit.control /usr/pgsql-9.5/share/extension/
-        cp ./udit--1.0.sql /usr/pgsql-9.5/share/extension/
+        cp ./audit--1.0.sql /usr/pgsql-9.5/share/extension/
 
 3. Edit the PostgreSQL configuration file, `/var/lib/pgsql/9.5/data/postgresql.conf`
 Find the line with `shared_preload_libraries` and change it to read:
