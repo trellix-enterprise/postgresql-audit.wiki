@@ -1,5 +1,6 @@
 ## v1.0.1
 * Provide backwards compatibility with released McAfee DAM sensor.
+* Support added for PostgreSQL 9.6.x.
 
 ## v1.0.0
 * Initial Release.
