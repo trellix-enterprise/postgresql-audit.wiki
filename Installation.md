@@ -10,7 +10,7 @@ off the trunk. They are usually stable, but do have a higher chance of
 containing new bugs.
 
 Make sure to download the proper binary distribution. There are separate
-binaries for PostgreSQL 9.2.13, 9.3.0, 9.4.0 and 9.5.0,
+binaries for PostgreSQL 9.2.13, 9.3.0, 9.4.0, 9.5.0 and 9.6.0,
 according to platform (32 or 64 bit). The 9.x.0 binaries are expected to
 work for all the minor releases.
 
