@@ -1,3 +1,7 @@
+## v 1.0.2
+* Update copyright information.
+* Add compilation information for PostgreSQL 9.6.x.
+
 ## v1.0.1
 * Provide backwards compatibility with released McAfee DAM sensor.
 * Support added for PostgreSQL 9.6.x.
