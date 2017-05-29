@@ -14,4 +14,4 @@ using the command:
 
   in `postgresql.conf` and restarting PostgreSQL.
 
-* See also the "Known Limitations" section with respect to version mismatches between the plugin and PostgreSQL.
+* See also the [[Known Limitations]] with respect to version mismatches between the plugin and PostgreSQL.
