@@ -6,10 +6,12 @@ using the command:
 
      show log_destination;
 
-Check the error log for Audit plugin messages to better understand what is happening during the install process.
+  Check the error log for Audit plugin messages to better understand what is happening during the install process.
 
-If there is a problem after installation, you can enable debug logging in the plugin by putting
+  If there is a problem after installation, you can enable debug logging in the plugin by putting
 
       isecgaudit.debug_logs = 1
 
-in `postgresql.conf` and restarting PostgreSQL.
+  in `postgresql.conf` and restarting PostgreSQL.
+
+* See also the "Known Limitations" section with respect to version mismatches between the plugin and PostgreSQL.
