@@ -1,5 +1,9 @@
 There are a few known limitations.
 
+* We do not support the "Enterprise" version of EDB PostgreSQL at this time, but have started looking into what it would take to be able to do so.
+
+   In preliminary testing with the "Standard" version of EDB PostgreSQL, our plugin works. We will be doing more thorough internal validation on this version.
+
 * Certain kinds of SQL statements (such as `CREATE TABLE foo AS select ...`) produce multiple auditing records.  This cannot be disabled due to the way PostgreSQL itself invokes various internal hooks.
 
 * The plugin cannot determine the accessed object for certain statements:
