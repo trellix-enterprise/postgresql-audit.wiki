@@ -13,7 +13,8 @@ Make sure to download the proper binary distribution. There are separate
 binaries for PostgreSQL, from versions 9.2.13, 9.3.0, 9.4.0, 9.5.0 and 9.6.0,
 according to platform (32 or 64 bit). The 9.x.0 binaries are expected to
 work for all the minor releases.  The 9.2.13 binary should work for all
-releases from 9.2.13 and forward.
+releases from 9.2.13 and forward. 
+We are also compatible with EDB PostgreSQL Standard server.
 
 ### Installation
 
