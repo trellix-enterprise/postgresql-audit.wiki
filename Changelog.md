@@ -1,3 +1,8 @@
+## v 1.0.3
+* Add support for Postgres EDB Enterprise 9.4.x, 9.5.x, 9.6.x.
+* Enhance plugin to reconnect sooner to avoid missing events.
+* Remove mkdir error message in case the directory already exists.
+
 ## v 1.0.2
 * Update copyright information.
 * Add compilation information for PostgreSQL 9.6.x.
