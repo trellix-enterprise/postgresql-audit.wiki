@@ -1,3 +1,7 @@
+## v 1.0.4
+* Added support for PG 10.1
+* Remove support for PG 9.2, all versions
+
 ## v 1.0.3
 * Add support for Postgres EDB Enterprise 9.4.x, 9.5.x, 9.6.x.  This fixes Issue [#2](https://github.com/mcafee/postgresql-audit/issues/2).
 * Enhance plugin to reconnect sooner to avoid missing events.
