@@ -10,10 +10,10 @@ off the trunk. They are usually stable, but do have a higher chance of
 containing new bugs.
 
 Make sure to download the proper binary distribution. There are separate
-binaries for PostgreSQL, from versions 9.3.0, 9.4.0, 9.5.0 and 9.6.0, and for EDB Postgres,
+binaries for PostgreSQL, from versions 9.3.0, 9.4.0, 9.5.0, 9.6.0 and 10.0, and for EDB Postgres (Enterprise),
 according to platform (32 or 64 bit). The 9.x.0 binaries are expected to
 work for all the minor releases.
-We are also compatible with EDB PostgreSQL Standard server.
+The binaries for regular PostgreSQL are compatible with EDB PostgreSQL Standard server.
 
 ### Installation
 
