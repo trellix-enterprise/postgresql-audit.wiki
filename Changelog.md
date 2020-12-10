@@ -1,5 +1,8 @@
 ## v 1.0.5
-* Added support for PG 10.2, 10.3, 10.4, 10.5 
+* Added support for PG 12.0, 12.1, 12.2, 12.3, 12.4
+* Added support for PG 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.8, 11.9
+* Added support for PG 10.2, 10.3, 10.4, 10.5, 10.11, 10.12, 10.13, 10.14
+* Added support for PG 9.4, 9.5, 9.6
 
 ## v 1.0.4
 * Added support for PG 10.1
