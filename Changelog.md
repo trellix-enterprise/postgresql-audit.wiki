@@ -1,5 +1,5 @@
 ## v 1.0.6
-* Added support for PG 13.0, 13.1, 13.2
+* Added support for PG 13.0, 13.1
 * Added os_user and appname details in events, where available.
 * This plugin will no longer support these EOL versions of PostgreSQL: 9.3.X and 9.2.X. For further details on PostgreSQL active versions, visit: https://www.postgresql.org/support/versioning/
 
