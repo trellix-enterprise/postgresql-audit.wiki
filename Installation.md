@@ -3,12 +3,6 @@
 Download the latest binary release from:
 https://github.com/mcafee/postgresql-audit/releases.
 
-Development snapshot builds are available at:
-https://bintray.com/mcafee/postgresql-audit-plugin/dev-snapshot (follow
-the latest version link and then the "Files" link). These builds are right
-off the trunk. They are usually stable, but do have a higher chance of
-containing new bugs.
-
 Make sure to download the proper binary distribution. There are separate
 binaries for PostgreSQL, from versions 9.4.0, 9.5.0, 9.6.0, 10, 11, 12, and 13
 according to platform (32 or 64 bit). The 9.x.0 binaries are expected to
