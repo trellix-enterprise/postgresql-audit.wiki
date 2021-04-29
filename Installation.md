@@ -1,7 +1,7 @@
 ### Download
 
 Download the latest binary release from:
-https://bintray.com/mcafee/postgresql-audit-plugin/release.
+https://github.com/mcafee/postgresql-audit/releases.
 
 Development snapshot builds are available at:
 https://bintray.com/mcafee/postgresql-audit-plugin/dev-snapshot (follow
