@@ -1,3 +1,7 @@
+## v 1.0.7
+* Support 64-bit PostgreSQL 13.2, 12.6, 11.11 and both 64-bit and 32-bit PostgreSQL 10.16, 9.6.21, 9.5.25
+* Plugin now provides PostgreSQL SQLSTATE (postgres_sqlstate) in events, where available.
+
 ## v 1.0.6
 * Added support for PG 13.1, 13.0, 12.5, 11.10, 10.15, 9.6.20, 9.6.19, 9.5.24
 * Added os_user and appname details in events, where available.
